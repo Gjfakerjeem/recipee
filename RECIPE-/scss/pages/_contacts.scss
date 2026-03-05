@@ -1,0 +1,97 @@
+.contactBanner {
+  background-color: #e6d3bd;
+  padding: 4rem 0 6rem;
+  text-align: center;
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  h2 {
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    font-weight: 600;
+    font-family: $font-secondary;
+  }
+
+  img {
+    width: 55rem;
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+.contacts {
+  padding: 5rem 0;
+  background: #f4f4f4;
+
+  &__wrapper {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 4rem;
+  }
+
+  &__left {
+    h3 {
+      margin-bottom: 1rem;
+    font-family: $font--primary;
+    }
+
+    p {
+      margin-bottom: 2rem;
+      color: #777;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 0.8rem;
+      border: 1px solid #ccc;
+      outline: none;
+    }
+
+    .btn {
+      width: fit-content;
+      padding: 0.6rem 1.5rem;
+      background: $clr--primary;
+      color: $clr--light;
+      border: none;
+      cursor: pointer;
+    }
+  }
+
+  &__right {
+    .contacts__info {
+      background: $clr--primary;
+      padding: 2rem;
+      color: $clr light;
+
+      h3 {
+        margin-bottom: 2rem;
+        font-family: $font-secondary;
+      }
+
+      .contacts__item {
+        margin-bottom: 1.5rem;
+
+        span {
+          font-weight: 600;
+          display: block;
+          margin-bottom: 0.5rem;
+        }
+
+        i {
+          margin-right: 0.5rem;
+        }
+      }
+    }
+  }
+}

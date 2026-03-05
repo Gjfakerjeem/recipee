@@ -1,0 +1,112 @@
+@use "../abstract/" as *;
+@use "../base/" as *;
+@use "../layout/" as *;
+
+
+.aboutBanner {
+  background-color: $clr--secondary;
+  width: 100%;
+  padding: 4rem 0;
+
+  @include centerAll;
+
+  &__wrapper {
+    text-align: center;
+
+    h3 {
+      padding: 2rem 0;
+      font-family: $font-secondary;
+    }
+
+    img {
+      width: 60rem;
+      max-width: 100%;
+    }
+  }
+}
+
+
+.about {
+  padding: 6rem 0;
+}
+
+.aboutContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+
+.aboutContainer--left {
+  width: 55%;
+
+  h3 {
+    padding-bottom: 2rem;
+    font-family: $font-secondary;
+  }
+
+  p {
+    text-align: justify;
+    margin-bottom: 2rem;
+    line-height: 1; 
+  }
+
+  ul {
+    margin-top: 2rem;
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+  }
+}
+
+
+.aboutContainer--right {
+  width: 40%;
+
+  h3{
+    font-family: $font-secondary;
+    color: $clr--primary
+
+  }
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__card {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+  }
+
+    img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+    }
+
+    .recipes__info {
+      small {
+        letter-spacing: 2px;
+        font-size: 1rem;
+        color: $clr--primary;
+      }
+
+      h4 {
+        font-family: $font-secondary;
+        font-weight: bold;
+      }
+
+      .recipes__stars {
+        color: $clr--primary;
+      }
+
+      a {
+        font-size: 0.9rem;
+        text-decoration: none;
+        color: $clr--dark;
+      }
+    }
+  }
